@@ -1,0 +1,35 @@
+# macOS Finder metadata
+.DS_Store
+
+# Editor cruft
+*.swp
+.idea/
+.vscode/
+
+# A WireGuard .conf is a private key with routing attached. No config file
+# belongs in a public repo, placeholder or not, because the habit is the control.
+*.conf
+
+# Router backups embed the WireGuard server private key. Never tracked.
+*.bin
+
+# Screenshots are the highest-value leak in a project like this: a settings page
+# capture carries the real hostname, the peer list, or the gateway's rules in one
+# image. No archive or image belongs here. Diagrams are generated from .mmd source.
+*.zip
+*.png
+*.jpg
+*.jpeg
+*.heic
+!diagrams/*.png
+
+# Drift logs record the real public IP that the placeholder policy exists to hide.
+logs/
+*.log
+
+# Env files hold the real hostname. Only an .example would ever be tracked.
+.env*
+!.env.example
+
+# Most of these rules guard files that should never exist in this tree at all.
+# That is the point: if one shows up here by mistake, git still refuses it.
