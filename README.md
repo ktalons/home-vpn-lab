@@ -90,11 +90,11 @@ it describes.
 - [lessons.md][lessons]: the proof behind every claim, and what I got wrong
 - [docs/README.md][docs]: every page in the repo, in one index
 
-## Contributing and security
+## Archived
 
-This is a finished writeup, but corrections are welcome through an issue. Report anything
-security-related privately, as the [account security policy][security] describes, rather
-than in a public issue.
+This project is finished and archived on GitHub as a read-only portfolio piece, so it does
+not take issues or pull requests. For questions or corrections, reach me through the
+[contact page](https://ktalons.github.io/contact/).
 
 ## Follow along
 
@@ -114,4 +114,3 @@ than in a public issue.
 [tools]: tools/README.md
 [topology]: diagrams/network-topology.mmd
 [docs]: docs/README.md
-[security]: https://github.com/ktalons/.github/blob/main/SECURITY.md
