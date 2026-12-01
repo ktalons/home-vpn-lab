@@ -1,4 +1,4 @@
-# home-vpn-lab
+![home-vpn-lab: WireGuard behind double NAT](assets/home-vpn-lab-banner.png)
 
 [![Status][status-badge]][build]
 [![Last commit][commit-badge]][commits]
@@ -98,10 +98,10 @@ than in a public issue.
 
 ## Follow along
 
-Project page: <https://ktalons.github.io/projects/home-vpn-lab/><br>
-Blog posts: <https://ktalons.github.io/blog/><br>
-Main site: <https://ktalons.github.io/><br>
-LinkedIn: <https://www.linkedin.com/in/ta1ons/>
+<img src="assets/home-vpn-lab-mark-64.png" width="20" align="top" alt=""> Project page: <https://ktalons.github.io/projects/home-vpn-lab/><br>
+<img src="assets/home-vpn-lab-mark-64.png" width="20" align="top" alt=""> Blog posts: <https://ktalons.github.io/blog/><br>
+<img src="assets/home-vpn-lab-mark-64.png" width="20" align="top" alt=""> Main site: <https://ktalons.github.io/><br>
+<img src="assets/home-vpn-lab-mark-64.png" width="20" align="top" alt=""> LinkedIn: <https://www.linkedin.com/in/ta1ons/>
 
 [status-badge]: https://img.shields.io/badge/status-complete-89b4fa
 [commit-badge]: https://img.shields.io/github/last-commit/ktalons/home-vpn-lab

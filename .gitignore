@@ -22,6 +22,8 @@
 *.jpeg
 *.heic
 !diagrams/*.png
+# The README banner and its mark are generated art with no network detail. Only those two.
+!assets/home-vpn-lab-*.png
 
 # Drift logs record the real public IP that the placeholder policy exists to hide.
 logs/
