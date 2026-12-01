@@ -130,3 +130,5 @@ from the outside instead: [tools/](tools/).
 - [x] Every claim above traces to an observed output, not an assumption
 - [x] Handshake, LAN reachability, DNS, egress, both leak tests, MTU, roaming, and reboot all verified
 - [x] Anti: nothing was declared working on the basis of a test run from the home LAN
+
+[Back to the documentation index](docs/README.md)

@@ -1,13 +1,11 @@
 # home-vpn-lab
 
-A WireGuard server on the router I already own, built to be understood as well as to work.
+[![Status][status-badge]][build]
+[![Last commit][commit-badge]][commits]
+[![WireGuard][wireguard-badge]][wireguard]
+[![Placeholders][placeholders-badge]](#whats-real-here)
 
-[![Status](https://img.shields.io/badge/status-complete-89b4fa)](build.md)
-[![Last commit](https://img.shields.io/github/last-commit/ktalons/home-vpn-lab)](https://github.com/ktalons/home-vpn-lab/commits/main)
-[![WireGuard](https://img.shields.io/badge/WireGuard-server-88171A)](https://www.wireguard.com/)
-[![Placeholders](https://img.shields.io/badge/real_IPs-none-89b4fa)](#whats-real-here)
-
-## Why
+**A WireGuard server on the router I already own, built to be understood as well as to work.**
 
 I wanted an authenticated way into my home network so I never have to forward a port to a
 service again, and I wanted to understand it rather than click until it worked. It runs
@@ -19,11 +17,17 @@ most of the learning was. The mistakes stayed in the docs on purpose. Completed
 
 | Doc | What it covers | Concepts | |
 |---|---|---|:---:|
-| [build.md](build.md) | recon to first handshake, double NAT and all | NAT layers, CGNAT, DDNS, WireGuard, DNAT | ✅ |
-| [lessons.md](lessons.md) | how I proved it, and what I got wrong | leak tests, MTU, TTL, ARP, hairpin NAT | ✅ |
-| [tools/](tools/) | a DDNS drift monitor, the check the router cannot do | DoH, testing failure paths | ✅ |
+| [build.md][build] | recon to first handshake, double NAT and all | NAT layers, CGNAT, DDNS, WireGuard, DNAT | ✅ |
+| [lessons.md][lessons] | how I proved it, and what I got wrong | leak tests, MTU, TTL, ARP, hairpin NAT | ✅ |
+| [tools/][tools] | a DDNS drift monitor, the check the router cannot do | DoH, testing failure paths | ✅ |
 
 ## Topology
+
+Peers on the internet reach an ISP-owned gateway, which forwards one UDP port to the
+Archer BE550 running the WireGuard server behind it. That double NAT is the whole story.
+
+<details>
+<summary>The network diagram, as built and verified</summary>
 
 ```mermaid
 flowchart TB
@@ -66,7 +70,9 @@ flowchart TB
     class Internet,Peer ext
 ```
 
-Canonical source: [diagrams/network-topology.mmd](diagrams/network-topology.mmd)
+Canonical source: [diagrams/network-topology.mmd][topology]
+
+</details>
 
 ## What's real here
 
@@ -78,9 +84,34 @@ rather than my real values. The one exception is 51820, which is WireGuard's def
 says nothing about this network. Nothing in this repo identifies or reaches the network
 it describes.
 
+## Documentation
+
+- [build.md][build]: the walkthrough, from feasibility checks to the first handshake
+- [lessons.md][lessons]: the proof behind every claim, and what I got wrong
+- [docs/README.md][docs]: every page in the repo, in one index
+
+## Contributing and security
+
+This is a finished writeup, but corrections are welcome through an issue. Report anything
+security-related privately, as the [account security policy][security] describes, rather
+than in a public issue.
+
 ## Follow along
 
-- Site: <https://ktalons.github.io/>
-- Blog: <https://ktalons.github.io/blog/>
-- Sibling repo, the SOC lab: <https://github.com/ktalons/talonsoclab>
-- LinkedIn: <https://www.linkedin.com/in/ta1ons/>
+Project page: <https://ktalons.github.io/projects/home-vpn-lab/><br>
+Blog posts: <https://ktalons.github.io/blog/><br>
+Main site: <https://ktalons.github.io/><br>
+LinkedIn: <https://www.linkedin.com/in/ta1ons/>
+
+[status-badge]: https://img.shields.io/badge/status-complete-89b4fa
+[commit-badge]: https://img.shields.io/github/last-commit/ktalons/home-vpn-lab
+[wireguard-badge]: https://img.shields.io/badge/WireGuard-server-88171A
+[placeholders-badge]: https://img.shields.io/badge/real_IPs-none-89b4fa
+[commits]: https://github.com/ktalons/home-vpn-lab/commits/main
+[wireguard]: https://www.wireguard.com/
+[build]: build.md
+[lessons]: lessons.md
+[tools]: tools/README.md
+[topology]: diagrams/network-topology.mmd
+[docs]: docs/README.md
+[security]: https://github.com/ktalons/.github/blob/main/SECURITY.md

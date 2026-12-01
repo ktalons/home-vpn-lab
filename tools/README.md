@@ -37,3 +37,5 @@ Schedule it every few hours with launchd or cron. The log lands in
 `~/.local/state/ddns-drift/` by default, or wherever `DDNS_LOG` points. End the install
 by confirming the job actually registered, for example `launchctl list | grep ddns`.
 **A failed registration is indistinguishable from a successful one by exit code alone.**
+
+[Back to the documentation index](../docs/README.md)

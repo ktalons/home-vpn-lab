@@ -188,3 +188,5 @@ carries exactly one inbound rule, which is the posture this build exists to crea
 - [x] Anti: no two devices share a peer config
 
 Proof of all of it lives in [lessons.md](lessons.md).
+
+[Back to the documentation index](docs/README.md)
